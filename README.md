@@ -27,7 +27,7 @@ python main.py
 
 ## Expected Output
 
-<img src="env.png" width="750">
+<img src="env.gif" width="750">
 
 ## Assignment
 
